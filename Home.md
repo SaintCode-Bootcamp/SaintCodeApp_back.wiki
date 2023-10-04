@@ -5,4 +5,7 @@
 
 Схема БД - https://miro.com/app/board/uXjVMvX7JDU=/?share_link_id=301551145164
 
+## Полезное
+1. Настройка CI/CD для nest.js
+
 
